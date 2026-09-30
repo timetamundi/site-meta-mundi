@@ -6,7 +6,7 @@ export const METAMUNDI_DATA = {
       rj: "+55 (21) 96898-8039"
     },
     social: {
-      instagram: "https://instagram.com/metamundi"
+      instagram: "https://instagram.com/meta.mundi"
     }
   },
   images: {
