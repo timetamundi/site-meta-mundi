@@ -386,11 +386,11 @@ export default function Layout({ children }: LayoutProps) {
           href={`https://wa.me/5511955076877?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20de%20viagens%20corporativas%20para%20minha%20empresa.`}
           target="_blank"
           rel="noopener noreferrer"
-          className="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20BA5A] text-white p-3.5 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-110 active:scale-95 group flex items-center gap-2"
+          className="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20BA5A] text-white p-3.5 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-110 active:scale-95 group flex items-center"
           title="Fale conosco pelo WhatsApp"
         >
           <WhatsAppIcon className="w-6 h-6 text-white" />
-          <span className="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-out text-sm font-semibold whitespace-nowrap">
+          <span className="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-500 ease-out text-sm font-semibold whitespace-nowrap">
             Falar no WhatsApp
           </span>
         </a>
