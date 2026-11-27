@@ -74,13 +74,13 @@ export default function Layout({ children }: LayoutProps) {
             </a>
           </div>
           <div className="flex items-center space-x-6">
-            <a href={`tel:${METAMUNDI_DATA.contact.phones.ce.replace(/\D/g, "")}`} className="flex items-center gap-1.5 hover:text-white transition-colors">
+            <a href={`tel:${METAMUNDI_DATA.contact.phones.sp1.replace(/\D/g, "")}`} className="flex items-center gap-1.5 hover:text-white transition-colors">
               <Phone className="w-3.5 h-3.5 text-[#52C473]" />
-              {METAMUNDI_DATA.contact.phones.ce} (CE)
+              {METAMUNDI_DATA.contact.phones.sp1} (SP)
             </a>
-            <a href={`tel:${METAMUNDI_DATA.contact.phones.rj.replace(/\D/g, "")}`} className="flex items-center gap-1.5 hover:text-white transition-colors">
+            <a href={`tel:${METAMUNDI_DATA.contact.phones.sp2.replace(/\D/g, "")}`} className="flex items-center gap-1.5 hover:text-white transition-colors">
               <Phone className="w-3.5 h-3.5 text-[#52C473]" />
-              {METAMUNDI_DATA.contact.phones.rj} (RJ)
+              {METAMUNDI_DATA.contact.phones.sp2} (SP)
             </a>
           </div>
         </div>
@@ -321,11 +321,11 @@ export default function Layout({ children }: LayoutProps) {
                 <div className="flex items-start gap-2.5">
                   <Phone className="w-4 h-4 text-[#52C473] mt-0.5 shrink-0" />
                   <div className="flex flex-col space-y-1">
-                    <a href={`tel:${METAMUNDI_DATA.contact.phones.ce.replace(/\D/g, "")}`} className="hover:text-white transition-colors">
-                      {METAMUNDI_DATA.contact.phones.ce} (CE)
+                    <a href={`tel:${METAMUNDI_DATA.contact.phones.sp1.replace(/\D/g, "")}`} className="hover:text-white transition-colors">
+                      {METAMUNDI_DATA.contact.phones.sp1} (SP)
                     </a>
-                    <a href={`tel:${METAMUNDI_DATA.contact.phones.rj.replace(/\D/g, "")}`} className="hover:text-white transition-colors">
-                      {METAMUNDI_DATA.contact.phones.rj} (RJ)
+                    <a href={`tel:${METAMUNDI_DATA.contact.phones.sp2.replace(/\D/g, "")}`} className="hover:text-white transition-colors">
+                      {METAMUNDI_DATA.contact.phones.sp2} (SP)
                     </a>
                   </div>
                 </div>
@@ -375,7 +375,7 @@ export default function Layout({ children }: LayoutProps) {
 
         {/* Botão Flutuante do WhatsApp */}
         <a
-          href={`https://wa.me/5585999030195?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20de%20viagens%20corporativas%20para%20minha%20empresa.`}
+          href={`https://wa.me/5511955076877?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20de%20viagens%20corporativas%20para%20minha%20empresa.`}
           target="_blank"
           rel="noopener noreferrer"
           className="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20BA5A] text-white p-3.5 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-110 active:scale-95 group flex items-center gap-2"

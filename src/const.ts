@@ -1,9 +1,9 @@
 export const METAMUNDI_DATA = {
   contact: {
-    email: "atendimento@metamundi.com.br",
+    email: "negocios@metamundi.com.br",
     phones: {
-      ce: "+55 (85) 99903-0195",
-      rj: "+55 (21) 96898-8039"
+      sp1: "+55 (11) 95507-6877",
+      sp2: "+55 (11) 98492-5096"
     },
     social: {
       instagram: "https://instagram.com/meta.mundi"
